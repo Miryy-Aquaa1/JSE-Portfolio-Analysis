@@ -1,2 +1,10 @@
-# JSE-Portfolio-Analysis
-A Python portfolio analysis for a risk-seeking investor. It uses ten JSE shares and monthly returns from 2015 to 2025 to compare an unrestricted portfolio with one that limits each share to between 3% and 30%.
+# JSE Portfolio Analysis
+Finds the best mix of ten JSE shares using monthly returns
+from 2015 to 2025, and compares two sets of portfolio weights.
+
+**Tools:** Python, pandas, SciPy, Matplotlib, yfinance
+
+**Start here:** [open the notebook](01_data.ipynb)
+
+This project grew out of a group assignment.
+Educational only, not investment advice.
